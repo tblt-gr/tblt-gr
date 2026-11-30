@@ -15,10 +15,10 @@ Outside of work, I build tools that solve everyday problems and experiment with 
 
 ## 🚀 Featured Projects
 
-- 🛜 **RssTube** - A self-hosted YouTube RSS reader to organize subscriptions and watch videos without a YouTube account.
-- 📊 **Cadran Budget** - A self-hosted application for managing personal finances, budgets, and investments.
-- 🌡️ **Weather Comparator** - Compare historical temperatures across years and against climate normals.
-- 🍿 **Tonight's Movie** - Find a movie to watch based on your preferences and streaming services.
+- 📊 **[Cadran Budget](https://github.com/tblt-gr/cadran)** - A self-hosted application for managing personal finances, budgets, and investments.
+- 🛜 **[RssTube](https://github.com/tblt-gr/rss-tube)** - A self-hosted YouTube RSS reader to organize subscriptions and watch videos without a YouTube account.
+- 🌡️ **[Weather Comparator](https://github.com/tblt-gr/weather-comparator)** - Compare historical temperatures across years and against climate normals.
+- 🍿 **[Tonight's Movie](https://github.com/tblt-gr/tonight-movie)** - Find a movie to watch based on your preferences and streaming services.
 
 ## 🤖 Beyond Coding
 
