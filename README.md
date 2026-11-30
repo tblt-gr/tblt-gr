@@ -28,6 +28,7 @@ My recent personal projects are largely implemented by AI agents, while I focus 
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tblt-gr&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tblt-gr&layout=compact&theme=tokyonight)
+<div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tblt-gr&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tblt-gr&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+</div>
