@@ -25,10 +25,3 @@ Outside of work, I build tools that solve everyday problems and experiment with 
 I'm currently exploring agent-driven development, experimenting with AI workflows, automation, and structured development processes.
 
 My recent personal projects are largely implemented by AI agents, while I focus on software design, technical decisions, specifications, and validation.
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tblt-gr&layout=compact&theme=tokyonight" alt="Top Languages" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=tblt-gr&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</div>
